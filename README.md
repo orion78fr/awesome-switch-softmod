@@ -115,6 +115,11 @@ A save manager (backup & restore game saves).
 A save editor and cheat enabler. Has an overlay.  
 If you plan on using cheats, remember to set `dmnt_cheats_enabled_by_default = u8!0x0` in `/atmosphere/system_settings.ini` to avoid enabling cheats by default but only via edizon.
 
+### [BGH](https://github.com/vystoria/BGH) ❔
+
+Makes a BIOS-style boot logo for hekate on the console itself, with your real specs.  
+Award and AMI layouts, optional Halloween / New Year screens.
+
 ## Overlays
 
 Using [nx-ovlloader](https://github.com/WerWolv/nx-ovlloader), you can have overlays for different utilities.  
