@@ -68,6 +68,10 @@ An NSP, NSZ, XCI, and XCZ Installer (supports more formats than Goldleaf but has
 
 Use USB or WiFi to transfer files to Awoo.
 
+### [SWizardNeo](https://github.com/SSStingg/SWizardNeo)
+
+Free and open-source (GPL-3.0) macOS app, 14 languages. Four modes in one app: MTP file manager for all Switch partitions, DBIbackend USB game installation, FTP wireless transfer, and Hekate USB SD card management with one-click Atmosphere pack upgrade. Website: https://swizardneo.31tu.com
+
 ## Utilities
 
 ### [sys-ftpd-light](https://github.com/cathery/sys-ftpd-light)
